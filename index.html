@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>رحلة النور | السيرة النبوية الشريفة</title>
+
+<style>
+
+body{
+font-family:Tahoma,sans-serif;
+background:#0f172a;
+color:white;
+margin:0;
+line-height:1.9;
+}
+
+header{
+text-align:center;
+padding:70px 20px;
+background:linear-gradient(#14532d,#0f172a);
+}
+
+h1{
+color:gold;
+font-size:3rem;
+}
+
+section{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin:15px 0;
+border-radius:15px;
+border-right:5px solid gold;
+transition:.4s;
+}
+
+.active-card{
+border:3px solid gold;
+box-shadow:0 0 20px gold;
+transform:scale(1.02);
+}
+
+h2{
+color:gold;
+}
+
+.controls{
+text-align:center;
+margin:20px;
+}
+
+button{
+margin:5px;
+padding:12px 18px;
+border:none;
+border-radius:12px;
+background:gold;
+color:black;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:#111827;
+}
+
+.correct{
+color:#00ff88;
+font-weight:bold;
+margin-top:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🌙 رحلة النور</h1>
+
+<p>
+السيرة النبوية الشريفة ومواقف خير الخلق ﷺ
+</p>
+
+</header>
+
+<div class="controls">
+
+<button onclick="loadVoice()">
+🔊 تفعيل الصوت
+</button>
+
+<button onclick="startReading()">
+▶ تشغيل
+</button>
+
+<button onclick="pauseReading()">
+⏸ إيقاف مؤقت
+</button>
+
+<button onclick="resumeReading()">
+▶ استكمال
+</button>
+
+<button onclick="stopReading()">
+⏹ إيقاف
+</button>
+
+<button onclick="prevCard()">
+⏮ السابق
+</button>
+
+<button onclick="nextCard()">
+⏭ التالي
+</button>
+
+</div>
+
+<section>
+
+<div class="card">
+<h2>الميلاد والنشأة</h2>
+<p>
+ولد النبي محمد ﷺ في مكة المكرمة عام الفيل.
+توفي والده قبل ولادته وكفله جده عبد المطلب ثم عمه أبو طالب.
+</p>
+</div>
+
+<div class="card">
+<h2>قبل البعثة</h2>
+<p>
+عرف بين قومه بالصادق الأمين.
+وعمل بالتجارة واشتهر بالأمانة والصدق.
+</p>
+</div>
+
+<div class="card">
+<h2>نزول الوحي</h2>
+<p>
+نزل جبريل عليه السلام بالوحي
+في غار حراء عندما بلغ الأربعين من عمره.
+</p>
+</div>
+
+<div class="card">
+<h2>الدعوة إلى الإسلام</h2>
+<p>
+بدأ الدعوة سرًا ثم جهر بها
+وصبر على الأذى في سبيل نشر الإسلام.
+</p>
+</div>
+
+<div class="card">
+<h2>عام الحزن</h2>
+<p>
+توفيت خديجة رضي الله عنها
+وتوفي أبو طالب في عام واحد.
+</p>
+</div>
+
+<div class="card">
+<h2>الإسراء والمعراج</h2>
+<p>
+أسرى الله بنبيه من المسجد الحرام
+إلى المسجد الأقصى ثم عرج به إلى السموات.
+</p>
+</div>
+
+<div class="card">
+<h2>الهجرة إلى المدينة</h2>
+<p>
+هاجر النبي ﷺ إلى المدينة المنورة
+وبنى المسجد النبوي الشريف.
+</p>
+</div>
+
+<div class="card">
+<h2>غزوة بدر</h2>
+<p>
+كانت أول انتصار كبير للمسلمين.
+</p>
+</div>
+<div class="card">
+<h2>غزوة أحد</h2>
+<p>
+تعلم المسلمون فيها دروسًا عظيمة
+في الطاعة والصبر والثبات.
+</p>
+</div>
+
+<div class="card">
+<h2>صلح الحديبية</h2>
+<p>
+كان سببًا في انتشار الإسلام
+ودخول الكثير من الناس فيه.
+</p>
+</div>
+
+<div class="card">
+<h2>فتح مكة</h2>
+<p>
+دخل النبي ﷺ مكة منتصرًا
+وعفا عن أهلها وقال:
+اذهبوا فأنتم الطلقاء.
+</p>
+</div>
+
+<div class="card">
+<h2>حجة الوداع</h2>
+<p>
+ألقى النبي ﷺ خطبة عظيمة
+أوصى فيها المسلمين بالتمسك بدين الله.
+</p>
+</div>
+
+<div class="card">
+<h2>وفاة النبي ﷺ</h2>
+<p>
+انتقل إلى الرفيق الأعلى
+بعد أن بلغ الرسالة وأدى الأمانة.
+</p>
+</div>
+
+<div class="card">
+<h2>رحمته بالأطفال</h2>
+<p>
+كان يلاعب الأطفال ويسلم عليهم
+ويعاملهم برحمة ولين.
+</p>
+</div>
+
+<div class="card">
+<h2>تواضعه ﷺ</h2>
+<p>
+كان يساعد أهل بيته
+ويجلس مع الفقراء والمساكين.
+</p>
+</div>
+
+<div class="card">
+<h2>معجزاته ﷺ</h2>
+<p>
+من معجزاته الإسراء والمعراج
+وانشقاق القمر بإذن الله.
+</p>
+</div>
+
+<div class="card">
+
+<h2>📝 الاختبار التفاعلي</h2>
+
+<p><b>1- في أي عام ولد النبي ﷺ ؟</b></p>
+
+<label>
+<input type="radio" name="q1" value="A">
+عام الفيل
+</label><br>
+
+<label>
+<input type="radio" name="q1" value="B">
+عام الهجرة
+</label>
+
+<div id="a1" class="correct"></div>
+
+<hr>
+
+<p><b>2- أين نزل الوحي أول مرة ؟</b></p>
+
+<label>
+<input type="radio" name="q2" value="A">
+غار حراء
+</label><br>
+
+<label>
+<input type="radio" name="q2" value="B">
+غار ثور
+</label>
+
+<div id="a2" class="correct"></div>
+
+<hr>
+
+<p><b>3- ما أول انتصار كبير للمسلمين ؟</b></p>
+
+<label>
+<input type="radio" name="q3" value="A">
+بدر
+</label><br>
+
+<label>
+<input type="radio" name="q3" value="B">
+أحد
+</label>
+
+<div id="a3" class="correct"></div>
+
+<hr>
+
+<p><b>4- ماذا فرض الله ليلة المعراج ؟</b></p>
+
+<label>
+<input type="radio" name="q4" value="A">
+الصلوات الخمس
+</label><br>
+
+<label>
+<input type="radio" name="q4" value="B">
+الزكاة
+</label>
+
+<div id="a4" class="correct"></div>
+
+<hr>
+
+<p><b>5- ماذا قال النبي ﷺ لأهل مكة ؟</b></p>
+
+<label>
+<input type="radio" name="q5" value="A">
+اذهبوا فأنتم الطلقاء
+</label><br>
+
+<label>
+<input type="radio" name="q5" value="B">
+اليوم يوم الانتقام
+</label>
+
+<div id="a5" class="correct"></div>
+
+<br>
+
+<button onclick="checkQuiz()">
+✅ تصحيح الاختبار
+</button>
+
+<h3 id="result"></h3>
+
+</div>
+</section>
+
+<footer>
+صلى الله وسلم وبارك على نبينا محمد ﷺ
+</footer>
+
+<script>
+
+let cards=document.querySelectorAll(".card");
+let currentIndex=0;
+let utterance=null;
+
+function loadVoice(){
+
+speechSynthesis.cancel();
+
+let speech=new SpeechSynthesisUtterance(
+"تم تفعيل الصوت بنجاح"
+);
+
+speech.lang="ar-SA";
+speech.rate=0.9;
+
+speechSynthesis.speak(speech);
+
+}
+
+function highlightCard(index){
+
+cards.forEach(card=>{
+card.classList.remove("active-card");
+});
+
+if(cards[index]){
+
+cards[index].classList.add("active-card");
+
+cards[index].scrollIntoView({
+behavior:"smooth",
+block:"center"
+});
+
+}
+
+}
+
+function readCard(index){
+
+if(index >= cards.length-1){
+return;
+}
+
+highlightCard(index);
+
+let title=
+cards[index]
+.querySelector("h2")
+.innerText;
+
+let text=
+cards[index]
+.querySelector("p")
+.innerText;
+
+utterance=
+new SpeechSynthesisUtterance(
+title + ". " + text
+);
+
+utterance.lang="ar-SA";
+utterance.rate=0.88;
+utterance.pitch=1;
+utterance.volume=1;
+
+utterance.onend=function(){
+
+currentIndex++;
+
+if(currentIndex < cards.length-1){
+
+readCard(currentIndex);
+
+}
+
+};
+
+speechSynthesis.speak(utterance);
+
+}
+
+function startReading(){
+
+speechSynthesis.cancel();
+
+currentIndex=0;
+
+readCard(currentIndex);
+
+}
+
+function pauseReading(){
+
+speechSynthesis.pause();
+
+}
+
+function resumeReading(){
+
+speechSynthesis.resume();
+
+}
+
+function stopReading(){
+
+speechSynthesis.cancel();
+
+cards.forEach(card=>{
+card.classList.remove("active-card");
+});
+
+}
+
+function nextCard(){
+
+speechSynthesis.cancel();
+
+if(currentIndex < cards.length-2){
+currentIndex++;
+}
+
+readCard(currentIndex);
+
+}
+
+function prevCard(){
+
+speechSynthesis.cancel();
+
+if(currentIndex > 0){
+currentIndex--;
+}
+
+readCard(currentIndex);
+
+}
+
+function checkQuiz(){
+
+let score=0;
+
+if(document.querySelector('input[name="q1"]:checked')?.value==="A") score++;
+if(document.querySelector('input[name="q2"]:checked')?.value==="A") score++;
+if(document.querySelector('input[name="q3"]:checked')?.value==="A") score++;
+if(document.querySelector('input[name="q4"]:checked')?.value==="A") score++;
+if(document.querySelector('input[name="q5"]:checked')?.value==="A") score++;
+
+document.getElementById("a1").innerHTML=
+"✅ الإجابة الصحيحة: عام الفيل";
+
+document.getElementById("a2").innerHTML=
+"✅ الإجابة الصحيحة: غار حراء";
+
+document.getElementById("a3").innerHTML=
+"✅ الإجابة الصحيحة: بدر";
+
+document.getElementById("a4").innerHTML=
+"✅ الإجابة الصحيحة: الصلوات الخمس";
+
+document.getElementById("a5").innerHTML=
+"✅ الإجابة الصحيحة: اذهبوا فأنتم الطلقاء";
+
+let message="";
+
+if(score===5){
+
+message="🏆 ممتاز! حصلت على 5 من 5";
+
+}else if(score>=3){
+
+message="⭐ جيد جدًا! حصلت على "+score+" من 5";
+
+}else{
+
+message="📚 تحتاج إلى مراجعة السيرة. حصلت على "+score+" من 5";
+
+}
+
+document.getElementById("result").innerHTML=
+message;
+
+speechSynthesis.cancel();
+
+let resultVoice=
+new SpeechSynthesisUtterance(
+message
+);
+
+resultVoice.lang="ar-SA";
+
+speechSynthesis.speak(
+resultVoice
+);
+
+}
+
+</script>
+
+</body>
+</html>
